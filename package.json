@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node init && vite",
-    "build": "node init && vite build",
+    "dev": "node initiate && vite",
+    "build": "node initiate && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
